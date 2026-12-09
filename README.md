@@ -2,7 +2,7 @@
 
 | **Name:** |MUGILVANNAN | **Reg. No.:** | 26019478|
 |---|---|---|---|
-| **Date:** | 04/12/2026| **Batch / Section:** | 26ODJ084|
+| **Date:** | 19/11/2026| **Batch / Section:** | 26ODJ084|
 
 ---
 
